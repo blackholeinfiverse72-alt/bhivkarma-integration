@@ -1,0 +1,1006 @@
+2025-10-17 16:02:23,864 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 16:02:24,264 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 16:02:24,264 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 16:02:28,057 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 16:02:28,057 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 16:02:32,160 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 16:02:40,564 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:02:40,564 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:02:40,565 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,565 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,569 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,569 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,571 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,571 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,571 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,684 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:02:40,684 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,684 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:02:40,685 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,686 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,686 - INFO - utils.rnanubandhan_manager - Created debt record b1cc3de7-9543-46d3-822a-2e992ab500cb: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:02:40,687 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,687 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,687 - INFO - utils.rnanubandhan_manager - Created debt record e1b264f0-8ed3-4df2-8694-b9623ca45f6f: user1 owes user2 -15.0 karma
+2025-10-17 16:02:40,687 - WARNING - utils.rnanubandhan_manager - Unknown debt type: service_debt
+2025-10-17 16:02:40,687 - INFO - utils.rnanubandhan_manager - Created debt record fbb98123-a2ed-4627-8a85-73411b426084: user3 owes user1 5.0 karma
+2025-10-17 16:02:40,688 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,688 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,688 - INFO - utils.rnanubandhan_manager - Created debt record 62b7848e-ee56-467d-acf3-9e5a6cbaf174: debtor owes creditor -10.0 karma
+2025-10-17 16:02:40,689 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,689 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,689 - INFO - utils.rnanubandhan_manager - Created debt record a2c5a2e7-8cd3-4896-bdd5-cb5ab504bb92: debtor owes creditor -10.0 karma
+2025-10-17 16:02:40,690 - INFO - utils.rnanubandhan_manager - Resolved debt a2c5a2e7-8cd3-4896-bdd5-cb5ab504bb92 using method: karma_repayment
+2025-10-17 16:02:40,691 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,691 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,692 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,692 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,692 - INFO - utils.rnanubandhan_manager - Created debt record b0bb0fbf-3b1b-408e-af66-3908e71eee6e: debtor owes creditor1 -10.0 karma
+2025-10-17 16:02:40,692 - INFO - utils.rnanubandhan_manager - Transferred debt b0bb0fbf-3b1b-408e-af66-3908e71eee6e from creditor1 to creditor2
+2025-10-17 16:02:40,693 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,693 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,694 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,694 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,694 - INFO - utils.rnanubandhan_manager - Created debt record 2c4daaa1-c4bc-41c1-bb55-5465e23185c7: test_user owes creditor1 -15.0 karma
+2025-10-17 16:02:40,694 - WARNING - utils.rnanubandhan_manager - Unknown debt type: service_debt
+2025-10-17 16:02:40,694 - INFO - utils.rnanubandhan_manager - Created debt record 4741fe51-3073-40a8-9dbb-d43c80e603ea: creditor2 owes test_user 8.0 karma
+2025-10-17 16:02:40,695 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,695 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,697 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:02:40,697 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:02:40,697 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:03:34,704 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:03:34,705 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:03:34,705 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,705 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,710 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,710 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,712 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:03:34,712 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,712 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: data/rnanubandhan_schema.json
+2025-10-17 16:03:34,828 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:03:34,829 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,829 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:03:34,830 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,830 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,830 - INFO - utils.rnanubandhan_manager - Created debt record 1a4d07f5-ef10-4892-b18d-d09487f72c7d: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:03:34,832 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,832 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,832 - INFO - utils.rnanubandhan_manager - Created debt record c4a8d6b9-57a7-4b56-ac0d-6701016767a0: user1 owes user2 -15.0 karma
+2025-10-17 16:03:34,832 - INFO - utils.rnanubandhan_manager - Created debt record 1a77497f-b9d4-4f64-a1a9-a19b322e8f1a: user3 owes user1 5.0 karma
+2025-10-17 16:03:34,833 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,833 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,833 - INFO - utils.rnanubandhan_manager - Created debt record 563bfde2-a4df-41cc-adb7-f210c12f87b8: debtor owes creditor -10.0 karma
+2025-10-17 16:03:34,834 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,835 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,835 - INFO - utils.rnanubandhan_manager - Created debt record ce7d31b2-c003-4bb7-88f0-3956e4e70bd2: debtor owes creditor -10.0 karma
+2025-10-17 16:03:34,835 - INFO - utils.rnanubandhan_manager - Resolved debt ce7d31b2-c003-4bb7-88f0-3956e4e70bd2 using method: karma_repayment
+2025-10-17 16:03:34,836 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,836 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,837 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,837 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,838 - INFO - utils.rnanubandhan_manager - Created debt record 89b0f33a-619b-4ca6-a5d7-89d582e314dc: debtor owes creditor1 -10.0 karma
+2025-10-17 16:03:34,838 - INFO - utils.rnanubandhan_manager - Transferred debt 89b0f33a-619b-4ca6-a5d7-89d582e314dc from creditor1 to creditor2
+2025-10-17 16:03:34,839 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,839 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,840 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,840 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,841 - INFO - utils.rnanubandhan_manager - Created debt record 0310e968-335e-4c76-92ff-35a80b3b46f8: test_user owes creditor1 -15.0 karma
+2025-10-17 16:03:34,841 - INFO - utils.rnanubandhan_manager - Created debt record 14a0cc43-2e60-4af4-87f3-6cb522aedf46: creditor2 owes test_user 8.0 karma
+2025-10-17 16:03:34,842 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,842 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,844 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:34,844 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:34,844 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:03:51,820 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:03:51,820 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:03:51,820 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,820 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,825 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,825 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,827 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,827 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,827 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,828 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:03:51,828 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,828 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:03:51,829 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,829 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,829 - INFO - utils.rnanubandhan_manager - Created debt record 66902abb-e4be-4149-b023-b3ffc5971cb4: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:03:51,831 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,831 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,831 - INFO - utils.rnanubandhan_manager - Created debt record baf10e55-731b-4ea9-aff7-3f64f0f64d15: user1 owes user2 -15.0 karma
+2025-10-17 16:03:51,832 - INFO - utils.rnanubandhan_manager - Created debt record 8ed5ba6c-086f-4d16-a295-cffcd73e95e7: user3 owes user1 5.0 karma
+2025-10-17 16:03:51,833 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,833 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,833 - INFO - utils.rnanubandhan_manager - Created debt record c4cbfe44-e4b5-41ab-ba6a-b75e3eecddfc: debtor owes creditor -10.0 karma
+2025-10-17 16:03:51,834 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,834 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,834 - INFO - utils.rnanubandhan_manager - Created debt record 1e9bf487-04f9-4f3e-a7f2-e18e984a9b60: debtor owes creditor -10.0 karma
+2025-10-17 16:03:51,834 - INFO - utils.rnanubandhan_manager - Resolved debt 1e9bf487-04f9-4f3e-a7f2-e18e984a9b60 using method: karma_repayment
+2025-10-17 16:03:51,836 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,836 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,837 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,837 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,837 - INFO - utils.rnanubandhan_manager - Created debt record 095cc845-5001-44e3-8dc3-1fa4d308ad86: debtor owes creditor1 -10.0 karma
+2025-10-17 16:03:51,837 - INFO - utils.rnanubandhan_manager - Transferred debt 095cc845-5001-44e3-8dc3-1fa4d308ad86 from creditor1 to creditor2
+2025-10-17 16:03:51,839 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,839 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,840 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,840 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,840 - INFO - utils.rnanubandhan_manager - Created debt record 5ba7f303-7696-4aee-b0f3-db3c17b43adf: test_user owes creditor1 -15.0 karma
+2025-10-17 16:03:51,840 - INFO - utils.rnanubandhan_manager - Created debt record 3e9dc2da-2850-4d62-8d2a-8325b76d3417: creditor2 owes test_user 8.0 karma
+2025-10-17 16:03:51,842 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,842 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,843 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:03:51,843 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:03:51,843 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:30:39,847 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:30:39,847 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:30:39,848 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:30:39,848 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:30:39,848 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:30:39,848 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:30:59,217 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:30:59,217 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:30:59,217 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:30:59,217 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:30:59,217 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:30:59,217 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:17,146 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:31:17,146 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:31:17,146 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:17,146 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:17,146 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:17,146 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:17,420 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:31:17.420311', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 16:31:37,577 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:31:37,577 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:31:37,578 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:37,578 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:37,578 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:37,578 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:37,858 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:31:37.858290', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 16:31:46,323 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: data/vedic_references.json
+2025-10-17 16:31:46,323 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:31:46,323 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,323 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,357 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,358 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,359 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,359 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,359 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,360 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:31:46,360 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,360 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:31:46,361 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,361 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,361 - INFO - utils.rnanubandhan_manager - Created debt record 27c311d3-5f91-4dbf-9f20-803a7c23fcd5: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:31:46,362 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,363 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,363 - INFO - utils.rnanubandhan_manager - Created debt record 9f473f62-8752-45ee-a66d-86d62e89370f: user1 owes user2 -15.0 karma
+2025-10-17 16:31:46,363 - INFO - utils.rnanubandhan_manager - Created debt record f8a82a27-4c50-48da-9c21-309c803f2f6f: user3 owes user1 5.0 karma
+2025-10-17 16:31:46,364 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,364 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,364 - INFO - utils.rnanubandhan_manager - Created debt record 2ef398a1-e4b5-4448-9e7f-a696ed84cd55: debtor owes creditor -10.0 karma
+2025-10-17 16:31:46,365 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,366 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,366 - INFO - utils.rnanubandhan_manager - Created debt record 6a34f662-4fac-4476-95aa-8dd5269a1938: debtor owes creditor -10.0 karma
+2025-10-17 16:31:46,366 - INFO - utils.rnanubandhan_manager - Resolved debt 6a34f662-4fac-4476-95aa-8dd5269a1938 using method: karma_repayment
+2025-10-17 16:31:46,367 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,367 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,369 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,369 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,369 - INFO - utils.rnanubandhan_manager - Created debt record 117d3531-d1da-4645-8ceb-66fcace8068b: debtor owes creditor1 -10.0 karma
+2025-10-17 16:31:46,369 - INFO - utils.rnanubandhan_manager - Transferred debt 117d3531-d1da-4645-8ceb-66fcace8068b from creditor1 to creditor2
+2025-10-17 16:31:46,370 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,370 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,371 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,371 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,372 - INFO - utils.rnanubandhan_manager - Created debt record 4c59e6ed-f5d5-4c51-aa85-9ae2e18fd2b5: test_user owes creditor1 -15.0 karma
+2025-10-17 16:31:46,372 - INFO - utils.rnanubandhan_manager - Created debt record 5508b2bb-c4c4-4e02-a77b-678f6dd8ab6b: creditor2 owes test_user 8.0 karma
+2025-10-17 16:31:46,373 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,373 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,374 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from c:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:31:46,374 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:31:46,374 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:33:55,078 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:33:55,078 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,078 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,078 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,078 - INFO - utils.rnanubandhan_manager - Created debt record f9ba2aba-0882-46ca-b71f-dc28b6e3774d: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:33:55,091 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,091 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,091 - INFO - utils.rnanubandhan_manager - Created debt record d87c932d-0dbe-480d-9508-bb2ebadfa9ec: user1 owes user2 -15.0 karma
+2025-10-17 16:33:55,092 - INFO - utils.rnanubandhan_manager - Created debt record 84d3b06f-d5f9-4925-a8a6-ff991811073e: user3 owes user1 5.0 karma
+2025-10-17 16:33:55,093 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,093 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,093 - INFO - utils.rnanubandhan_manager - Created debt record 85202a7b-afeb-4ed6-a0e5-e42de8b5fa23: debtor owes creditor -10.0 karma
+2025-10-17 16:33:55,095 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,095 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,095 - INFO - utils.rnanubandhan_manager - Created debt record 79b82284-0fd2-44d2-ab2c-80732a6b2dd3: debtor owes creditor -10.0 karma
+2025-10-17 16:33:55,095 - INFO - utils.rnanubandhan_manager - Resolved debt 79b82284-0fd2-44d2-ab2c-80732a6b2dd3 using method: karma_repayment
+2025-10-17 16:33:55,096 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,096 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,098 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,098 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,098 - INFO - utils.rnanubandhan_manager - Created debt record c90e5075-301c-4537-8457-7378085531dd: debtor owes creditor1 -10.0 karma
+2025-10-17 16:33:55,098 - INFO - utils.rnanubandhan_manager - Transferred debt c90e5075-301c-4537-8457-7378085531dd from creditor1 to creditor2
+2025-10-17 16:33:55,100 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,100 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,101 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,101 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,101 - INFO - utils.rnanubandhan_manager - Created debt record 8271cc19-29ca-4d2e-8524-969bf080873e: test_user owes creditor1 -15.0 karma
+2025-10-17 16:33:55,101 - INFO - utils.rnanubandhan_manager - Created debt record ebb9e730-fbee-46a0-8ee4-8e148908757b: creditor2 owes test_user 8.0 karma
+2025-10-17 16:33:55,102 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,102 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,103 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:33:55,103 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:33:55,103 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:34:01,717 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:01,717 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:01,717 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:01,717 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:34:01,717 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:01,717 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:34:02,002 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:34:02.002417', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 16:34:24,460 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,460 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,460 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,460 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,460 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,471 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,471 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,472 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:34:24,473 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,473 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:34:24,474 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,475 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,476 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,476 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,477 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,477 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,478 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,479 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,480 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,480 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,481 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,481 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:24,594 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:24,594 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:51,740 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:51,740 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:55,763 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:55,764 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:55,764 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:55,764 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:34:55,764 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:55,765 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:34:58,661 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:34:58,661 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:34:58,662 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:58,662 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:34:58,662 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:34:58,662 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:35:03,234 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:35:03,234 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:35:03,234 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:35:03,234 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:35:03,234 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:35:03,234 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:35:03,234 - INFO - utils.rnanubandhan_manager - Created debt record 00c06661-bf98-4562-8a06-4ad72dc9d65a: user1 owes user2 -10.0 karma
+2025-10-17 16:35:17,693 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:35:17,693 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:35:17,693 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:35:17,693 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:35:17,693 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:35:17,693 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:35:17,893 - INFO - __main__ - Starting Karma Tracker API...
+2025-10-17 16:35:17,893 - INFO - __main__ - Initialized 3 test users
+2025-10-17 16:35:17,893 - INFO - __main__ - Rnanubandhan system initialized
+2025-10-17 16:35:17,893 - INFO - __main__ - Karma Tracker API ready!
+2025-10-17 16:35:32,190 - INFO - __main__ - Karma event emitted: {"event_id": "9d80ac20-942c-46b9-925c-d2f021ea1270", "event_type": "karma_updated", "timestamp": "2025-10-17T16:35:32.190483", "payload": {"user_id": "test_user", "karma_score": 10.0, "source_action": "learning_task_completed", "updated_at": "2025-10-17T16:35:32.190483"}}
+2025-10-17 16:35:32,190 - INFO - __main__ - Updated karma for user test_user: learning_task_completed (10.0) -> 10.0
+2025-10-17 16:35:38,381 - INFO - utils.rnanubandhan_manager - Created debt record dafd4743-195c-4256-8513-8f13813484d8: user1 owes user2 -15.0 karma
+2025-10-17 16:35:56,633 - INFO - utils.rnanubandhan_manager - Created debt record 1037cd32-d2cf-47a3-8ec6-6932d557380c: user1 owes user2 -15.0 karma
+2025-10-17 16:40:36,541 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:40:36,542 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:40:36,542 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,542 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,548 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,548 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,584 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,584 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,585 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,586 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,586 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,587 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:40:36,587 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,588 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:40:36,589 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,589 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,589 - INFO - utils.rnanubandhan_manager - Created debt record c58888d5-9750-4a4d-b56c-66bd5795e74f: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:40:36,590 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,590 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,590 - INFO - utils.rnanubandhan_manager - Created debt record b6afe37f-607a-45e2-8ee0-91281b3db06f: user1 owes user2 -15.0 karma
+2025-10-17 16:40:36,590 - INFO - utils.rnanubandhan_manager - Created debt record 385822bf-f95f-4b48-8b2b-64272f31ae1e: user3 owes user1 5.0 karma
+2025-10-17 16:40:36,591 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,591 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,591 - INFO - utils.rnanubandhan_manager - Created debt record 3132c065-f42c-4de6-9dd2-b45fb5977747: debtor owes creditor -10.0 karma
+2025-10-17 16:40:36,592 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,592 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,592 - INFO - utils.rnanubandhan_manager - Created debt record adb6ac01-3906-4915-9418-ee58e31aef1c: debtor owes creditor -10.0 karma
+2025-10-17 16:40:36,593 - INFO - utils.rnanubandhan_manager - Resolved debt adb6ac01-3906-4915-9418-ee58e31aef1c using method: karma_repayment
+2025-10-17 16:40:36,593 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,594 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,594 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,595 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,595 - INFO - utils.rnanubandhan_manager - Created debt record b50c40e6-fde5-4e08-a4ce-2b62c4d72bf5: debtor owes creditor1 -10.0 karma
+2025-10-17 16:40:36,595 - INFO - utils.rnanubandhan_manager - Transferred debt b50c40e6-fde5-4e08-a4ce-2b62c4d72bf5 from creditor1 to creditor2
+2025-10-17 16:40:36,596 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,596 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,597 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,597 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,597 - INFO - utils.rnanubandhan_manager - Created debt record 01d4abb2-4bf8-4f72-9652-c8f346225ecc: test_user owes creditor1 -15.0 karma
+2025-10-17 16:40:36,597 - INFO - utils.rnanubandhan_manager - Created debt record da99d59d-59a4-4f47-ad0e-e5ddddcebe17: creditor2 owes test_user 8.0 karma
+2025-10-17 16:40:36,598 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,598 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,599 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:40:36,599 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:40:36,599 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:40:36,609 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:40:36.609041', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 16:48:26,983 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:26,983 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:32,268 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:32,269 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:32,269 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:48:32,269 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:48:32,269 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:48:32,270 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:48:32,270 - INFO - utils.rnanubandhan_manager - Created debt record 5b09a77c-ff9d-4b00-a2b9-81b6d827a1bc: user1 owes user2 -10.0 karma
+2025-10-17 16:48:37,057 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,057 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,061 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,061 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,063 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,063 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,063 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,064 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:48:37,195 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:48:37,195 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:49:21,231 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:49:21,231 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:49:21,233 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:49:21,233 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,710 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,710 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,715 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,715 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,716 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,716 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,716 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,716 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:52:57,716 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,716 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:52:57,720 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,720 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,722 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,722 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,723 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,723 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,724 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,724 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,725 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,726 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,727 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,727 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:52:57,729 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:52:57,729 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:53:02,964 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:53:02,964 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:53:02,964 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:53:02,964 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:53:02,970 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:53:02,970 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:53:03,208 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:53:03.208723', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 16:53:19,008 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:53:19,008 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:53:19,008 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:53:19,008 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:54:10,989 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:54:10,989 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:54:10,989 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:54:10,990 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:55:45,285 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:55:45,286 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:55:45,287 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:55:45,287 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:58:39,166 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 16:58:41,067 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 16:58:46,991 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:58:46,991 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:58:46,992 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:58:46,992 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:58:46,992 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:58:46,992 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:58:51,266 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 16:58:51,579 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 16:58:51,579 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 16:58:51,896 - INFO - utils.response_composer - ResponseComposer initialized with grounding verification
+2025-10-17 16:58:52,196 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 16:58:52,770 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 16:58:52,770 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 16:58:56,267 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 16:59:09,238 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 16:59:20,375 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 16:59:20,663 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 16:59:20,663 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 16:59:21,677 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 16:59:21,677 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 16:59:25,164 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 16:59:34,360 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:34,360 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:34,361 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,361 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,637 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,637 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,648 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,649 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,651 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,651 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,651 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,652 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:59:34,652 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,653 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 16:59:34,654 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,654 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,654 - INFO - utils.rnanubandhan_manager - Created debt record 4c283818-d15d-4755-8668-9b39d1b5cdca: debtor_user owes creditor_user -10.0 karma
+2025-10-17 16:59:34,655 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,655 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,655 - INFO - utils.rnanubandhan_manager - Created debt record 59e2a7a1-3d2e-4051-ac5c-8a43d5af9034: user1 owes user2 -15.0 karma
+2025-10-17 16:59:34,656 - INFO - utils.rnanubandhan_manager - Created debt record 60d17eb0-a462-44fb-8f89-5a724e6c4d3c: user3 owes user1 5.0 karma
+2025-10-17 16:59:34,657 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,657 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,657 - INFO - utils.rnanubandhan_manager - Created debt record d6ea9afc-f84c-4112-8f4a-beeb6032934d: debtor owes creditor -10.0 karma
+2025-10-17 16:59:34,659 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,659 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,659 - INFO - utils.rnanubandhan_manager - Created debt record 72fe2a91-140f-4b16-ba39-53df99788583: debtor owes creditor -10.0 karma
+2025-10-17 16:59:34,659 - INFO - utils.rnanubandhan_manager - Resolved debt 72fe2a91-140f-4b16-ba39-53df99788583 using method: karma_repayment
+2025-10-17 16:59:34,660 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,661 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,662 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,662 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,662 - INFO - utils.rnanubandhan_manager - Created debt record ef894731-9d04-4eac-a843-b4de867516a6: debtor owes creditor1 -10.0 karma
+2025-10-17 16:59:34,662 - INFO - utils.rnanubandhan_manager - Transferred debt ef894731-9d04-4eac-a843-b4de867516a6 from creditor1 to creditor2
+2025-10-17 16:59:34,664 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,664 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,666 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,666 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,666 - INFO - utils.rnanubandhan_manager - Created debt record 8dad35f3-c6eb-46c5-a4f8-498d2e19eef7: test_user owes creditor1 -15.0 karma
+2025-10-17 16:59:34,666 - INFO - utils.rnanubandhan_manager - Created debt record 10038f53-236d-4453-be3c-4a4e66105d35: creditor2 owes test_user 8.0 karma
+2025-10-17 16:59:34,667 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,667 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,669 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:34,669 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:34,669 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 16:59:39,861 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,861 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,866 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,866 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,868 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,868 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,868 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,869 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:59:39,869 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,870 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 16:59:39,871 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,871 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,873 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,873 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,874 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,874 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,876 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,876 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,877 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,877 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,878 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,879 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:39,880 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:39,880 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:44,562 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 16:59:44,562 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 16:59:44,563 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:44,563 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:44,563 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 16:59:44,563 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 16:59:44,802 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T16:59:44.802291', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 17:05:13,346 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:05:25,412 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:05:25,708 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:05:25,708 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:05:26,797 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:05:26,797 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:05:30,264 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:08:49,020 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:49,020 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:49,021 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,021 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,025 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,026 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,027 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,027 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,028 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,029 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 17:08:49,029 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,029 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 17:08:49,030 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,030 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,030 - INFO - utils.rnanubandhan_manager - Created debt record 34e8a010-cc06-4ad5-9ab6-7ae63f23fcf6: debtor_user owes creditor_user -10.0 karma
+2025-10-17 17:08:49,031 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,031 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,031 - INFO - utils.rnanubandhan_manager - Created debt record 1bc305ae-73b0-492f-a0b8-5cbe0459025e: user1 owes user2 -15.0 karma
+2025-10-17 17:08:49,032 - INFO - utils.rnanubandhan_manager - Created debt record 4deb8786-1ac6-4454-b9ac-efbdb58a1513: user3 owes user1 5.0 karma
+2025-10-17 17:08:49,033 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,033 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,033 - INFO - utils.rnanubandhan_manager - Created debt record 2a2fde38-ff0c-4849-98a9-e463435ce98d: debtor owes creditor -10.0 karma
+2025-10-17 17:08:49,034 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,034 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,034 - INFO - utils.rnanubandhan_manager - Created debt record 473de3b3-1cec-4f0d-badf-0522f892ed02: debtor owes creditor -10.0 karma
+2025-10-17 17:08:49,035 - INFO - utils.rnanubandhan_manager - Resolved debt 473de3b3-1cec-4f0d-badf-0522f892ed02 using method: karma_repayment
+2025-10-17 17:08:49,036 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,036 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,037 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,037 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,037 - INFO - utils.rnanubandhan_manager - Created debt record 645786f8-ed2f-4635-9f00-f9a9a40d74d9: debtor owes creditor1 -10.0 karma
+2025-10-17 17:08:49,037 - INFO - utils.rnanubandhan_manager - Transferred debt 645786f8-ed2f-4635-9f00-f9a9a40d74d9 from creditor1 to creditor2
+2025-10-17 17:08:49,039 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,039 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,040 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,040 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,040 - INFO - utils.rnanubandhan_manager - Created debt record 6ed06753-6b56-4db0-bde0-57c3bad54332: test_user owes creditor1 -15.0 karma
+2025-10-17 17:08:49,040 - INFO - utils.rnanubandhan_manager - Created debt record 6609b213-c733-47e8-bf8c-032da86144b1: creditor2 owes test_user 8.0 karma
+2025-10-17 17:08:49,042 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,042 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,043 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:08:49,043 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:08:49,043 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 17:08:57,275 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,275 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,285 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,285 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,287 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,287 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,287 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,288 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 17:08:57,288 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,289 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 17:08:57,290 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,290 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,291 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,291 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,291 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,291 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,294 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,294 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,294 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,296 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,297 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,297 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:08:57,298 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:08:57,298 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:02,137 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:02,137 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:02,137 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:02,137 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:02,139 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:02,139 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:02,397 - INFO - core.karma_client - Karma event emitted: {'event_id': 'test-uuid', 'event_type': 'karma_updated', 'timestamp': '2025-10-17T17:09:02.397210', 'payload': {'user_id': 'test_user', 'karma_score': 25.0, 'source_action': 'learning_task_completed'}}
+2025-10-17 17:09:10,532 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:10,904 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:10,904 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:11,254 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:11,254 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:11,256 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:11,256 - INFO - composer.compose - Policy selected template test_template for task test_task_001
+2025-10-17 17:09:11,256 - INFO - composer.compose - Composition completed for task test_task_001. Template: test_template, Grounded: True, Time: 0.000s
+2025-10-17 17:09:11,697 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:11,698 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:11,712 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:11,712 - INFO - composer.compose - Policy selected template generative_standard for task test_task_001
+2025-10-17 17:09:11,713 - WARNING - composer.compose - Grounding failed for task test_task_001. Score: 0.240
+2025-10-17 17:09:11,713 - INFO - composer.compose - Fallback applied for task test_task_001. New score: 0.750
+2025-10-17 17:09:11,713 - INFO - composer.compose - Composition completed for task test_task_001. Template: extractive_heavy, Grounded: True, Time: 0.001s
+2025-10-17 17:09:12,059 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:12,059 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:12,060 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:12,061 - INFO - composer.compose - Using explicit template balanced_hybrid for task test_task_001
+2025-10-17 17:09:12,061 - INFO - composer.compose - Composition completed for task test_task_001. Template: balanced_hybrid, Grounded: True, Time: 0.001s
+2025-10-17 17:09:12,414 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:12,415 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:12,417 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:12,417 - ERROR - composer.compose - Composition failed for task test_task_001: Test error
+2025-10-17 17:09:12,767 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:12,767 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:13,124 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:13,124 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:13,510 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:13,510 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:14,002 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:14,002 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:14,389 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:14,389 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:14,736 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:14,736 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:15,073 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:15,073 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:15,433 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:15,433 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:15,440 - INFO - composer.compose - Updated composition reward for task test_task: template=test_template, reward=0.800
+2025-10-17 17:09:15,450 - INFO - composer.gru - GRUResponseModel initialized with vocab_size=1000, hidden_dim=256, num_layers=2
+2025-10-17 17:09:15,452 - INFO - composer.gru - GRUResponseModel initialized with vocab_size=100, hidden_dim=64, num_layers=2
+2025-10-17 17:09:15,480 - INFO - composer.gru - GRUComposer initialized (stub)
+2025-10-17 17:09:15,482 - INFO - composer.gru - GRUComposer initialized (stub)
+2025-10-17 17:09:15,482 - WARNING - composer.gru - GRU composition not implemented - using fallback
+2025-10-17 17:09:15,483 - INFO - composer.gru - GRUTemplateAdapter initialized (stub)
+2025-10-17 17:09:15,863 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:15,863 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:15,864 - INFO - composer.compose - Starting composition for task integration_test
+2025-10-17 17:09:15,864 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task integration_test
+2025-10-17 17:09:15,864 - INFO - composer.compose - Policy selected template generative_standard for task integration_test
+2025-10-17 17:09:15,922 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.060, citations=0.000, consistency=0.000, overall=0.024, grounded=False
+2025-10-17 17:09:15,922 - WARNING - composer.compose - Grounding failed for task integration_test. Score: 0.019
+2025-10-17 17:09:15,923 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task integration_test. Score: 0.019
+2025-10-17 17:09:15,923 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task integration_test
+2025-10-17 17:09:15,962 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.282, citations=0.000, consistency=0.500, overall=0.263, grounded=False
+2025-10-17 17:09:15,962 - INFO - composer.compose - Fallback applied for task integration_test. New score: 0.263
+2025-10-17 17:09:15,963 - INFO - composer.compose - Composition completed for task integration_test. Template: balanced_hybrid, Grounded: False, Time: 0.099s
+2025-10-17 17:09:16,436 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:16,436 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:16,437 - INFO - composer.compose - Starting composition for task no_sources_test
+2025-10-17 17:09:16,437 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task no_sources_test
+2025-10-17 17:09:16,437 - INFO - composer.compose - Policy selected template generative_standard for task no_sources_test
+2025-10-17 17:09:16,437 - WARNING - utils.grounding_verifier - No source texts provided for grounding verification
+2025-10-17 17:09:16,437 - WARNING - composer.compose - Grounding failed for task no_sources_test. Score: 0.000
+2025-10-17 17:09:16,437 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task no_sources_test. Score: 0.000
+2025-10-17 17:09:16,437 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task no_sources_test
+2025-10-17 17:09:16,437 - WARNING - utils.grounding_verifier - No source texts provided for grounding verification
+2025-10-17 17:09:16,437 - INFO - composer.compose - Fallback applied for task no_sources_test. New score: 0.000
+2025-10-17 17:09:16,438 - INFO - composer.compose - Composition completed for task no_sources_test. Template: balanced_hybrid, Grounded: False, Time: 0.000s
+2025-10-17 17:09:16,782 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:16,782 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:16,782 - INFO - composer.compose - Starting composition for task timing_test
+2025-10-17 17:09:16,782 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task timing_test
+2025-10-17 17:09:16,783 - INFO - composer.compose - Policy selected template generative_standard for task timing_test
+2025-10-17 17:09:16,811 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.021, citations=0.000, consistency=0.333, overall=0.108, grounded=False
+2025-10-17 17:09:16,811 - WARNING - composer.compose - Grounding failed for task timing_test. Score: 0.087
+2025-10-17 17:09:16,811 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task timing_test. Score: 0.087
+2025-10-17 17:09:16,811 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task timing_test
+2025-10-17 17:09:16,827 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.100, citations=0.167, consistency=0.000, overall=0.090, grounded=False
+2025-10-17 17:09:16,827 - INFO - composer.compose - Fallback applied for task timing_test. New score: 0.072
+2025-10-17 17:09:16,828 - INFO - composer.compose - Composition completed for task timing_test. Template: balanced_hybrid, Grounded: False, Time: 0.046s
+2025-10-17 17:09:29,218 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:29,218 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:29,218 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:29,218 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,786 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:31,822 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,823 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,824 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,824 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,825 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,826 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 17:09:31,826 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,826 - WARNING - utils.rnanubandhan_manager - Rnanubandhan schema file not found: nonexistent/file.json
+2025-10-17 17:09:31,827 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,827 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,827 - INFO - utils.rnanubandhan_manager - Created debt record 78e12eb6-3e04-4033-a1e1-d94e751864c1: debtor_user owes creditor_user -10.0 karma
+2025-10-17 17:09:31,829 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,829 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,829 - INFO - utils.rnanubandhan_manager - Created debt record e86c9648-dd91-4083-b733-afa03dc13bbe: user1 owes user2 -15.0 karma
+2025-10-17 17:09:31,829 - INFO - utils.rnanubandhan_manager - Created debt record 21c57a85-0001-453a-a24d-3ce5a5c135de: user3 owes user1 5.0 karma
+2025-10-17 17:09:31,830 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,830 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,831 - INFO - utils.rnanubandhan_manager - Created debt record d3b4ecb7-9235-4679-8cf7-0e9d9fc0421b: debtor owes creditor -10.0 karma
+2025-10-17 17:09:31,832 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,832 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,832 - INFO - utils.rnanubandhan_manager - Created debt record 38cb1cc3-d46c-4326-85b9-933876762442: debtor owes creditor -10.0 karma
+2025-10-17 17:09:31,832 - INFO - utils.rnanubandhan_manager - Resolved debt 38cb1cc3-d46c-4326-85b9-933876762442 using method: karma_repayment
+2025-10-17 17:09:31,833 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,834 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,835 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,835 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,835 - INFO - utils.rnanubandhan_manager - Created debt record 2a0d0644-e629-452c-b1af-47f2eaf8a5a2: debtor owes creditor1 -10.0 karma
+2025-10-17 17:09:31,836 - INFO - utils.rnanubandhan_manager - Transferred debt 2a0d0644-e629-452c-b1af-47f2eaf8a5a2 from creditor1 to creditor2
+2025-10-17 17:09:31,837 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,837 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,838 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,839 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,839 - INFO - utils.rnanubandhan_manager - Created debt record 17059aef-5c5a-40c8-92eb-d37f91cd5b88: test_user owes creditor1 -15.0 karma
+2025-10-17 17:09:31,839 - INFO - utils.rnanubandhan_manager - Created debt record 44426c48-b356-42f3-a39e-74accaab8eb9: creditor2 owes test_user 8.0 karma
+2025-10-17 17:09:31,840 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,840 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,841 - INFO - utils.rnanubandhan_manager - Loaded Rnanubandhan schema from C:\Users\Gauri\Downloads\bhiv-karma-main\bhiv-karma-main\data\rnanubandhan_schema.json
+2025-10-17 17:09:31,842 - INFO - utils.rnanubandhan_manager - Rnanubandhan Manager initialized successfully
+2025-10-17 17:09:31,842 - INFO - utils.rnanubandhan_manager - Adjusted karma for user test_user by 10.0
+2025-10-17 17:09:31,847 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,847 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,849 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,849 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,849 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,850 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 17:09:31,850 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,850 - WARNING - utils.vedic_karma_mapper - Vedic references file not found: nonexistent/file.json
+2025-10-17 17:09:31,851 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,852 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,853 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,853 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,855 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,855 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,856 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,856 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,858 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,858 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,859 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,859 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:31,861 - INFO - utils.vedic_karma_mapper - Loaded Vedic references from data/vedic_references.json
+2025-10-17 17:09:31,861 - INFO - utils.vedic_karma_mapper - Vedic Karma Mapper initialized successfully
+2025-10-17 17:09:32,205 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:32,205 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:32,547 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:32,547 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:32,549 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:32,549 - INFO - composer.compose - Policy selected template test_template for task test_task_001
+2025-10-17 17:09:32,550 - INFO - composer.compose - Composition completed for task test_task_001. Template: test_template, Grounded: True, Time: 0.001s
+2025-10-17 17:09:32,987 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:32,987 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:32,989 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:32,989 - INFO - composer.compose - Policy selected template generative_standard for task test_task_001
+2025-10-17 17:09:32,989 - WARNING - composer.compose - Grounding failed for task test_task_001. Score: 0.240
+2025-10-17 17:09:32,989 - INFO - composer.compose - Fallback applied for task test_task_001. New score: 0.750
+2025-10-17 17:09:32,989 - INFO - composer.compose - Composition completed for task test_task_001. Template: extractive_heavy, Grounded: True, Time: 0.000s
+2025-10-17 17:09:33,339 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:33,339 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:33,341 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:33,341 - INFO - composer.compose - Using explicit template balanced_hybrid for task test_task_001
+2025-10-17 17:09:33,341 - INFO - composer.compose - Composition completed for task test_task_001. Template: balanced_hybrid, Grounded: True, Time: 0.000s
+2025-10-17 17:09:33,689 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:33,689 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:33,689 - INFO - composer.compose - Starting composition for task test_task_001
+2025-10-17 17:09:33,689 - ERROR - composer.compose - Composition failed for task test_task_001: Test error
+2025-10-17 17:09:34,039 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:34,039 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:34,373 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:34,373 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:34,739 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:34,739 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:35,074 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:35,074 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:35,570 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:35,570 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:35,910 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:35,910 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:36,251 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:36,251 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:36,597 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:36,597 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:36,604 - INFO - composer.compose - Updated composition reward for task test_task: template=test_template, reward=0.800
+2025-10-17 17:09:36,611 - INFO - composer.gru - GRUResponseModel initialized with vocab_size=1000, hidden_dim=256, num_layers=2
+2025-10-17 17:09:36,614 - INFO - composer.gru - GRUResponseModel initialized with vocab_size=100, hidden_dim=64, num_layers=2
+2025-10-17 17:09:36,619 - INFO - composer.gru - GRUComposer initialized (stub)
+2025-10-17 17:09:36,621 - INFO - composer.gru - GRUComposer initialized (stub)
+2025-10-17 17:09:36,621 - WARNING - composer.gru - GRU composition not implemented - using fallback
+2025-10-17 17:09:36,623 - INFO - composer.gru - GRUTemplateAdapter initialized (stub)
+2025-10-17 17:09:36,988 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:36,988 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:36,989 - INFO - composer.compose - Starting composition for task integration_test
+2025-10-17 17:09:36,989 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task integration_test
+2025-10-17 17:09:36,989 - INFO - composer.compose - Policy selected template generative_standard for task integration_test
+2025-10-17 17:09:37,036 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.060, citations=0.000, consistency=0.000, overall=0.024, grounded=False
+2025-10-17 17:09:37,036 - WARNING - composer.compose - Grounding failed for task integration_test. Score: 0.019
+2025-10-17 17:09:37,038 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task integration_test. Score: 0.019
+2025-10-17 17:09:37,038 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task integration_test
+2025-10-17 17:09:37,077 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.282, citations=0.000, consistency=0.500, overall=0.263, grounded=False
+2025-10-17 17:09:37,077 - INFO - composer.compose - Fallback applied for task integration_test. New score: 0.263
+2025-10-17 17:09:37,078 - INFO - composer.compose - Composition completed for task integration_test. Template: balanced_hybrid, Grounded: False, Time: 0.089s
+2025-10-17 17:09:37,425 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:37,426 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:37,426 - INFO - composer.compose - Starting composition for task no_sources_test
+2025-10-17 17:09:37,426 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task no_sources_test
+2025-10-17 17:09:37,426 - INFO - composer.compose - Policy selected template generative_standard for task no_sources_test
+2025-10-17 17:09:37,426 - WARNING - utils.grounding_verifier - No source texts provided for grounding verification
+2025-10-17 17:09:37,426 - WARNING - composer.compose - Grounding failed for task no_sources_test. Score: 0.000
+2025-10-17 17:09:37,426 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task no_sources_test. Score: 0.000
+2025-10-17 17:09:37,427 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task no_sources_test
+2025-10-17 17:09:37,427 - WARNING - utils.grounding_verifier - No source texts provided for grounding verification
+2025-10-17 17:09:37,427 - INFO - composer.compose - Fallback applied for task no_sources_test. New score: 0.000
+2025-10-17 17:09:37,427 - INFO - composer.compose - Composition completed for task no_sources_test. Template: balanced_hybrid, Grounded: False, Time: 0.001s
+2025-10-17 17:09:37,783 - INFO - reinforcement.template_selector - TemplateSelector initialized with epsilon=0.2
+2025-10-17 17:09:37,783 - INFO - composer.compose - ResponseComposer initialized
+2025-10-17 17:09:37,784 - INFO - composer.compose - Starting composition for task timing_test
+2025-10-17 17:09:37,784 - INFO - reinforcement.template_selector - Template exploitation: selected generative_standard for task timing_test
+2025-10-17 17:09:37,784 - INFO - composer.compose - Policy selected template generative_standard for task timing_test
+2025-10-17 17:09:37,813 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.021, citations=0.000, consistency=0.333, overall=0.108, grounded=False
+2025-10-17 17:09:37,813 - WARNING - composer.compose - Grounding failed for task timing_test. Score: 0.087
+2025-10-17 17:09:37,813 - WARNING - reinforcement.template_selector - Grounding failure for template generative_standard in task timing_test. Score: 0.087
+2025-10-17 17:09:37,813 - INFO - reinforcement.template_selector - Fallback to template balanced_hybrid for task timing_test
+2025-10-17 17:09:37,829 - INFO - utils.grounding_verifier - Grounding verification: overlap=0.100, citations=0.167, consistency=0.000, overall=0.090, grounded=False
+2025-10-17 17:09:37,829 - INFO - composer.compose - Fallback applied for task timing_test. New score: 0.072
+2025-10-17 17:09:37,829 - INFO - composer.compose - Composition completed for task timing_test. Template: balanced_hybrid, Grounded: False, Time: 0.046s
+2025-10-17 17:13:23,967 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:13:35,563 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:13:35,854 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:13:35,854 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:13:36,465 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:13:37,436 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:13:37,437 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:13:41,228 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:13:46,272 - INFO - agents.audio_agent - Whisper model loaded successfully
+2025-10-17 17:13:50,567 - WARNING - huggingface_hub.file_download - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-10-17 17:15:43,272 - INFO - agents.audio_agent - Wav2Vec2 model loaded successfully
+2025-10-17 17:15:43,881 - INFO - agents.audio_agent - Whisper model loaded successfully
+2025-10-17 17:15:46,596 - INFO - agents.audio_agent - Wav2Vec2 model loaded successfully
+2025-10-17 17:15:46,608 - INFO - agents.audio_agent - Loaded audio with soundfile: 16000Hz
+2025-10-17 17:15:47,152 - INFO - agents.audio_agent - Whisper model loaded successfully
+2025-10-17 17:15:49,864 - INFO - agents.audio_agent - Wav2Vec2 model loaded successfully
+2025-10-17 17:15:49,868 - INFO - agents.audio_agent - Processing audio file: C:\Users\Gauri\AppData\Local\Temp\tmp7k19xh74.wav
+2025-10-17 17:15:49,869 - INFO - agents.audio_agent - Audio file size: 64044 bytes
+2025-10-17 17:15:49,869 - INFO - agents.audio_agent - Attempting Whisper transcription...
+2025-10-17 17:15:49,869 - INFO - agents.audio_agent - Whisper transcription successful: Hello, this is a test...
+2025-10-17 17:15:49,869 - INFO - agents.audio_agent - Audio transcribed successfully using whisper: Hello, this is a test...
+2025-10-17 17:15:50,486 - INFO - agents.audio_agent - Whisper model loaded successfully
+2025-10-17 17:15:52,868 - INFO - agents.audio_agent - Wav2Vec2 model loaded successfully
+2025-10-17 17:15:52,869 - INFO - agents.audio_agent - Processing audio file: nonexistent.wav
+2025-10-17 17:15:52,869 - ERROR - agents.audio_agent - Audio file not found: nonexistent.wav
+2025-10-17 17:15:53,411 - INFO - agents.audio_agent - Whisper model loaded successfully
+2025-10-17 17:15:55,793 - INFO - agents.audio_agent - Wav2Vec2 model loaded successfully
+2025-10-17 17:15:55,795 - INFO - agents.audio_agent - Processing audio file: C:\Users\Gauri\AppData\Local\Temp\tmp51cv4f7k.wav
+2025-10-17 17:15:55,795 - INFO - agents.audio_agent - Audio file size: 0 bytes
+2025-10-17 17:15:55,796 - ERROR - agents.audio_agent - Audio file is empty
+2025-10-17 17:15:55,839 - INFO - comtypes.client._code_cache - Could not import comtypes.gen, trying to create it.
+2025-10-17 17:15:55,840 - INFO - comtypes.client._code_cache - Created comtypes.gen directory: 'C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2025-10-17 17:15:55,840 - INFO - comtypes.client._code_cache - Writing __init__.py file: 'C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\comtypes\gen\__init__.py'
+2025-10-17 17:15:55,847 - INFO - comtypes.client._code_cache - Using writeable comtypes cache directory: 'C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\comtypes\gen'
+2025-10-17 17:15:55,856 - INFO - comtypes.client._generate - Could not import comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4: No module named 'comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4'
+2025-10-17 17:15:55,863 - INFO - comtypes.client._generate - # Generating comtypes.gen._C866CA3A_32F7_11D2_9602_00C04F8EE628_0_5_4
+2025-10-17 17:15:55,922 - INFO - comtypes.client._generate - # Generating comtypes.gen.SpeechLib
+2025-10-17 17:15:55,926 - INFO - comtypes.client._generate - Could not import comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0: No module named 'comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0'
+2025-10-17 17:15:55,927 - INFO - comtypes.client._generate - # Generating comtypes.gen._00020430_0000_0000_C000_000000000046_0_2_0
+2025-10-17 17:15:55,931 - INFO - comtypes.client._generate - # Generating comtypes.gen.stdole
+2025-10-17 17:15:56,250 - INFO - agents.voice_persona_agent - Pyttsx3 TTS engine initialized
+2025-10-17 17:15:56,250 - INFO - agents.voice_persona_agent - VoicePersonaAgent initialized with 4 personas
+2025-10-17 17:15:56,294 - INFO - agents.voice_persona_agent - Pyttsx3 TTS engine initialized
+2025-10-17 17:15:56,294 - INFO - agents.voice_persona_agent - VoicePersonaAgent initialized with 4 personas
+2025-10-17 17:15:56,327 - INFO - agents.voice_persona_agent - Pyttsx3 TTS engine initialized
+2025-10-17 17:15:56,328 - INFO - agents.voice_persona_agent - VoicePersonaAgent initialized with 4 personas
+2025-10-17 17:15:56,329 - INFO - agents.voice_persona_agent - Synthesizing speech: persona='assistant', language='en', text='Hello, this is a test...'
+2025-10-17 17:15:56,362 - INFO - agents.voice_persona_agent - Pyttsx3 TTS engine initialized
+2025-10-17 17:15:56,363 - INFO - agents.voice_persona_agent - VoicePersonaAgent initialized with 4 personas
+2025-10-17 17:15:56,364 - WARNING - agents.voice_persona_agent - Unknown persona 'invalid_persona', using 'assistant'
+2025-10-17 17:15:56,364 - INFO - agents.voice_persona_agent - Synthesizing speech: persona='assistant', language='en', text='Hello...'
+2025-10-17 17:15:56,934 - INFO - agents.voice_persona_agent - Generated speech file: audio_output\speech_fff2fef1_assistant_en.mp3
+2025-10-17 17:15:56,966 - INFO - agents.voice_persona_agent - Pyttsx3 TTS engine initialized
+2025-10-17 17:15:56,966 - INFO - agents.voice_persona_agent - VoicePersonaAgent initialized with 4 personas
+2025-10-17 17:16:38,173 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:16:38,173 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:16:38,243 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:16:44,213 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:16:56,666 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:16:56,960 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:16:56,960 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:16:57,505 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:16:58,621 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:16:58,621 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:17:02,194 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:17:02,213 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:17:02,214 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:17:02,283 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:17:02,285 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:17:02,285 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:17:02,285 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:17:02,287 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:17:02,287 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:17:02,287 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:17:02,287 - INFO - utils.voice_control - Voice control system initialized
+2025-10-17 17:17:10,936 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:17:24,525 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:17:24,824 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:17:24,825 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:17:25,359 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:17:26,428 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:17:26,428 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:17:29,978 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:17:38,801 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:17:52,362 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:17:52,678 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:17:52,678 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:17:53,232 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:17:54,240 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:17:54,240 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:17:57,663 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:18:26,970 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:18:40,251 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:18:40,566 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:18:40,566 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:18:41,110 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:18:42,166 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:18:42,167 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:18:46,127 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:18:46,145 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:18:46,145 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:18:46,215 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:18:46,216 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:18:46,217 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:18:46,217 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:18:46,218 - INFO - utils.voice_control - Porcupine available but using keyword matching for demo
+2025-10-17 17:18:46,218 - INFO - utils.voice_control - WebRTC VAD initialized
+2025-10-17 17:18:46,218 - INFO - utils.voice_control - PyAudio initialized
+2025-10-17 17:18:46,218 - INFO - utils.voice_control - Voice control system initialized
+2025-10-17 17:18:54,924 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:19:00,785 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:19:13,492 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:19:13,788 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:19:13,789 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:19:14,324 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:19:15,396 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:19:15,396 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:19:18,898 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:19:45,039 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:19:58,613 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:19:58,929 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:19:58,931 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:19:59,476 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:20:00,554 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:20:00,555 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:20:04,075 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:20:23,733 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:20:36,529 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:20:36,830 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:20:36,831 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:20:37,368 - INFO - integration.web_interface - ✅ File validation utilities loaded successfully
+2025-10-17 17:20:38,456 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:20:38,456 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:20:42,080 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully
+2025-10-17 17:20:55,048 - INFO - reinforcement.replay_buffer - Loaded replay buffer from logs/learning_log.json
+2025-10-17 17:21:05,849 - WARNING - tensorflow - From C:\Users\Gauri\AppData\Roaming\Python\Python312\site-packages\tf_keras\src\losses.py:2976: The name tf.losses.sparse_softmax_cross_entropy is deprecated. Please use tf.compat.v1.losses.sparse_softmax_cross_entropy instead.
+
+2025-10-17 17:21:06,343 - INFO - datasets - TensorFlow version 2.20.0 available.
+2025-10-17 17:21:06,343 - INFO - datasets - JAX version 0.7.0 available.
+2025-10-17 17:21:07,318 - INFO - sentence_transformers.SentenceTransformer - Use pytorch device_name: cpu
+2025-10-17 17:21:07,318 - INFO - sentence_transformers.SentenceTransformer - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-10-17 17:21:10,765 - INFO - integration.web_interface - ✅ Nipun adapter loaded successfully

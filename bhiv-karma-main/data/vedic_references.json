@@ -1,0 +1,431 @@
+{
+  "vedas": {
+    "rig_veda": {
+      "name": "Ṛgveda",
+      "description": "The oldest of the Vedas, containing hymns dedicated to various deities",
+      "sections": {
+        "mandalas": 10,
+        "hymns": 1028,
+        "verses": 10600
+      },
+      "key_verses": [
+        {
+          "verse_id": "RV 1.1.1",
+          "text": "Agnimīḷe puṇo asmāt |",
+          "translation": "I praise Agni, the priest of the sacrifice...",
+          "karma_context": "Invocation of divine fire for spiritual purification",
+          "karma_types": ["spiritual_practice", "ritual_observance"]
+        },
+        {
+          "verse_id": "RV 10.129.1-7",
+          "text": "Nāsadāsīn no sadāsīt |",
+          "translation": "There was neither non-existence nor existence then...",
+          "karma_context": "Cosmological reflection on the nature of creation",
+          "karma_types": ["philosophical_inquiry", "metaphysical_contemplation"]
+        }
+      ]
+    },
+    "sama_veda": {
+      "name": "Sāmaveda",
+      "description": "The Veda of melodies and chants, containing hymns set to musical notes",
+      "sections": {
+        "arcikas": 2,
+        "hymns": 1875,
+        "verses": 1549
+      },
+      "key_verses": [
+        {
+          "verse_id": "SV 1.1.1.1",
+          "text": "Agnimā jyotiragnimā |",
+          "translation": "Agni is light, Agni is radiance...",
+          "karma_context": "Chanting for divine illumination and wisdom",
+          "karma_types": ["spiritual_practice", "devotional_singing"]
+        }
+      ]
+    },
+    "yajur_veda": {
+      "name": "Yajurveda",
+      "description": "The Veda of rituals, containing prose mantras for worship and sacrifice",
+      "sections": {
+        "shukla": {
+          "name": "White Yajurveda",
+          "verses": 40
+        },
+        "krishna": {
+          "name": "Black Yajurveda", 
+          "verses": 1971
+        }
+      },
+      "key_verses": [
+        {
+          "verse_id": "YV 39.1",
+          "text": "Sarvaṃ khalvidaṃ brahma |",
+          "translation": "All this is Brahman...",
+          "karma_context": "Understanding the unity of existence",
+          "karma_types": ["philosophical_inquiry", "spiritual_realization"]
+        }
+      ]
+    },
+    "atharva_veda": {
+      "name": "Atharvaveda",
+      "description": "The Veda of spells and incantations, dealing with worldly concerns",
+      "sections": {
+        "books": 20,
+        "hymns": 760,
+        "verses": 6000
+      },
+      "key_verses": [
+        {
+          "verse_id": "AV 12.1.62",
+          "text": "Janam śraddhā ca kṛṣṇaś ca |",
+          "translation": "May faith and prosperity increase...",
+          "karma_context": "Prayers for prosperity and righteous living",
+          "karma_types": ["ritual_observance", "worldly_wellbeing"]
+        }
+      ]
+    }
+  },
+  "brahmanas": {
+    "shatapatha_brahmana": {
+      "name": "Śatapatha Brāhmaṇa",
+      "description": "The largest of the Brahmanas, associated with the Śukla Yajurveda, containing explanations of rituals and their meanings",
+      "key_teachings": [
+        {
+          "verse": "ŚB 1.6.1.1",
+          "text": "Aham evāgre āsīt |",
+          "translation": "In the beginning, I alone existed...",
+          "karma_context": "The concept of the Self as the ultimate reality and its implications for spiritual practice",
+          "karma_types": ["spiritual_realization", "metaphysical_contemplation"]
+        }
+      ]
+    },
+    "aitareya_brahmana": {
+      "name": "Aitareya Brāhmaṇa",
+      "description": "Associated with the Ṛgveda, focusing on the significance of rituals and their proper performance",
+      "key_teachings": [
+        {
+          "verse": "AB 1.1.1",
+          "text": "Prajāpatir vai prajānām ātmā |",
+          "translation": "Prajapati is the Self of beings...",
+          "karma_context": "Understanding the relationship between the creator and creation in ritual practice",
+          "karma_types": ["ritual_observance", "dharma_understanding"]
+        }
+      ]
+    }
+  },
+  "aranyakas": {
+    "aitareya_aranyaka": {
+      "name": "Aitareya Āraṇyaka",
+      "description": "Forest text associated with the Ṛgveda, dealing with meditation and the significance of the sacred syllable OM",
+      "key_teachings": [
+        {
+          "verse": "AA 1.2.1",
+          "text": "Praṇavaḥ sarvavedāntaḥ |",
+          "translation": "The sacred syllable is the essence of all Vedanta...",
+          "karma_context": "The significance of OM in meditation and spiritual realization",
+          "karma_types": ["spiritual_practice", "metaphysical_contemplation"]
+        }
+      ]
+    },
+    "kaushitaki_aranyaka": {
+      "name": "Kauṣītaki Āraṇyaka",
+      "description": "Forest text associated with the Śukla Yajurveda, focusing on the knowledge of the Self",
+      "key_teachings": [
+        {
+          "verse": "KA 2.1",
+          "text": "Puruṣo vai śiraḥ |",
+          "translation": "The Purusha is the head...",
+          "karma_context": "Understanding the cosmic person and its relation to individual consciousness",
+          "karma_types": ["spiritual_realization", "philosophical_inquiry"]
+        }
+      ]
+    }
+  },
+  "upanishads": {
+    "katha_upanishad": {
+      "name": "Kaṭhopaniṣad",
+      "description": "Dialogue between Nachiketa and Yama on the nature of the Self and death",
+      "key_teachings": [
+        {
+          "verse": "KU 1.2.12",
+          "text": "Na tatra sūryo bhāti na candratārakaṃ |",
+          "translation": "There the sun does not shine, nor moon and stars...",
+          "karma_context": "Understanding the transcendental nature of the Self",
+          "karma_types": ["spiritual_realization", "metaphysical_contemplation"]
+        },
+        {
+          "verse": "KU 1.2.20",
+          "text": "Ātmānaṃ rathinaṃ paśyān |",
+          "translation": "The Self should be seen as the lord of the chariot...",
+          "karma_context": "Guidance on self-realization and spiritual discipline",
+          "karma_types": ["spiritual_practice", "self_discipline"]
+        }
+      ]
+    },
+    "chandogya_upanishad": {
+      "name": "Chāndogya Upaniṣad",
+      "description": "One of the oldest Upanishads, discussing the syllable AUM and the doctrine of 'Tat Tvam Asi'",
+      "key_teachings": [
+        {
+          "verse": "CU 6.8.7",
+          "text": "Tat tvam asi |",
+          "translation": "That thou art...",
+          "karma_context": "Realization of the unity of individual self with universal consciousness",
+          "karma_types": ["spiritual_realization", "philosophical_inquiry"]
+        }
+      ]
+    },
+    "brihadaranyaka_upanishad": {
+      "name": "Bṛhadāraṇyaka Upaniṣad",
+      "description": "One of the principal Upanishads, containing the dialogue between Yajnavalkya and Gargi",
+      "key_teachings": [
+        {
+          "verse": "BU 1.4.10",
+          "text": "Ahaṃ brahmāsmi |",
+          "translation": "I am Brahman...",
+          "karma_context": "Affirmation of divine identity and cosmic consciousness",
+          "karma_types": ["spiritual_realization", "self_affirmation"]
+        }
+      ]
+    },
+    "ishavasya_upanishad": {
+      "name": "Īśāvāsya Upaniṣad",
+      "description": "A short Upanishad forming part of the Yajurveda, emphasizing renunciation and devotion",
+      "key_teachings": [
+        {
+          "verse": "IU 1",
+          "text": "Īśāvāsyam idaṃ sarvaṃ |",
+          "translation": "All this is pervaded by the Lord...",
+          "karma_context": "Understanding divine immanence in all existence",
+          "karma_types": ["devotional_practice", "philosophical_inquiry"]
+        }
+      ]
+    },
+    "mandukya_upanishad": {
+      "name": "Māṇḍūkya Upaniṣad",
+      "description": "A short Upanishad that explains the syllable AUM and the four states of consciousness",
+      "key_teachings": [
+        {
+          "verse": "MU 7",
+          "text": "Aum ity etad akṣaram |",
+          "translation": "AUM - this imperishable word...",
+          "karma_context": "Understanding the nature of consciousness and reality through the sacred syllable",
+          "karma_types": ["metaphysical_contemplation", "spiritual_realization"]
+        }
+      ]
+    },
+    "prashna_upanishad": {
+      "name": "Praśna Upaniṣad",
+      "description": "An Upanishad in the form of questions and answers, dealing with the origin of creation",
+      "key_teachings": [
+        {
+          "verse": "PU 6.7",
+          "text": "Puruṣa evedaṃ sarvaṃ |",
+          "translation": "This Purusha alone is all this...",
+          "karma_context": "Understanding the cosmic person and the source of creation",
+          "karma_types": ["philosophical_inquiry", "cosmic_law"]
+        }
+      ]
+    },
+    "mundaka_upanishad": {
+      "name": "Muṇḍaka Upaniṣad",
+      "description": "An Upanishad that divides knowledge into higher and lower, emphasizing the knowledge of Brahman",
+      "key_teachings": [
+        {
+          "verse": "MU 1.1.4-5",
+          "text": "Brahma vidyāyāṃ yo dīkṣitaḥ |",
+          "translation": "He who has been initiated into the knowledge of Brahman...",
+          "karma_context": "The importance of proper initiation and guidance in spiritual learning",
+          "karma_types": ["spiritual_practice", "dharma_understanding"]
+        }
+      ]
+    },
+    "taittiriya_upanishad": {
+      "name": "Taittirīya Upaniṣad",
+      "description": "An Upanishad that discusses the nature of Brahman and the importance of education",
+      "key_teachings": [
+        {
+          "verse": "TU 2.1",
+          "text": "Satyaṃ vada, dharmam cara |",
+          "translation": "Speak the truth, practice righteousness...",
+          "karma_context": "Ethical conduct and the pursuit of knowledge as fundamental duties",
+          "karma_types": ["ethical_conduct", "truthfulness"]
+        }
+      ]
+    }
+  },
+  "smritis": {
+    "manusmriti": {
+      "name": "Manusmṛti",
+      "description": "Also known as Laws of Manu, dealing with dharma, social order, and righteous conduct",
+      "key_teachings": [
+        {
+          "verse": "MS 4.138",
+          "text": "Satyaṃ brūyāt priyaṃ brūyāt |",
+          "translation": "Speak the truth, speak what is pleasant...",
+          "karma_context": "Guidance on righteous speech and ethical communication",
+          "karma_types": ["ethical_conduct", "truthfulness"]
+        },
+        {
+          "verse": "MS 12.6",
+          "text": "Karmaṇā daiva netreṇa |",
+          "translation": "One's own karma, not fate, determines one's destiny...",
+          "karma_context": "Understanding personal responsibility for actions and their consequences",
+          "karma_types": ["karmic_law", "personal_responsibility"]
+        }
+      ]
+    },
+    "yajnavalkya_smriti": {
+      "name": "Yājñavalkya Smṛti",
+      "description": "A treatise on dharma, considered more liberal than Manusmriti",
+      "key_teachings": [
+        {
+          "verse": "YS 1.112",
+          "text": "Dharmasya mūlaṃ satyaṃ ca |",
+          "translation": "The root of dharma is truth...",
+          "karma_context": "Foundation of righteous conduct in truth and honesty",
+          "karma_types": ["ethical_conduct", "truthfulness"]
+        }
+      ]
+    },
+    "narada_smriti": {
+      "name": "Nārada Smṛti",
+      "description": "Focuses on civil and criminal law, judicial procedures",
+      "key_teachings": [
+        {
+          "verse": "NS 1.4",
+          "text": "Ahimsā satyam asteyam |",
+          "translation": "Non-violence, truth, non-stealing...",
+          "karma_context": "Fundamental virtues for righteous living",
+          "karma_types": ["ethical_conduct", "non_violence"]
+        }
+      ]
+    },
+    "parashara_smriti": {
+      "name": "Parāśara Smṛti",
+      "description": "Discusses dharma, varna system, and righteous conduct for different ages",
+      "key_teachings": [
+        {
+          "verse": "PS 1.26",
+          "text": "Kṛte yad dharmaḥ saṃkhye syāt |",
+          "translation": "In the Kṛta age, dharma was fourfold...",
+          "karma_context": "Understanding dharma according to cosmic ages",
+          "karma_types": ["dharma_understanding", "cosmic_law"]
+        }
+      ]
+    },
+    "vishnu_smriti": {
+      "name": "Viṣṇu Smṛti",
+      "description": "One of the eighteen Smritis, dealing with religious ceremonies, customs, and duties",
+      "key_teachings": [
+        {
+          "verse": "VS 42.18",
+          "text": "Sarva bhūteṣu yaḥ paśyed ātmānam avikāritam |",
+          "translation": "He who sees the unchanging Self in all beings...",
+          "karma_context": "The principle of seeing the divine in all beings and its karmic implications",
+          "karma_types": ["spiritual_realization", "non_violence"]
+        }
+      ]
+    },
+    "yajnavalkya_smriti_dharma": {
+      "name": "Yājñavalkya Smṛti - Dharma",
+      "description": "Focus on the dharma section of Yajnavalkya Smriti with emphasis on righteous conduct",
+      "key_teachings": [
+        {
+          "verse": "YS 1.8",
+          "text": "Dharmo rakṣati rakṣitaḥ |",
+          "translation": "Dharma protects those who protect it...",
+          "karma_context": "The reciprocal relationship between following dharma and receiving protection",
+          "karma_types": ["dharma_understanding", "ethical_conduct"]
+        }
+      ]
+    }
+  },
+  "karma_mapping": {
+    "spiritual_practice": {
+      "positive_karma": 15,
+      "scripture_references": ["RV 1.1.1", "SV 1.1.1.1", "KU 1.2.20", "MU 7", "AA 1.2.1"],
+      "description": "Engaging in meditation, prayer, or other spiritual disciplines"
+    },
+    "ritual_observance": {
+      "positive_karma": 10,
+      "scripture_references": ["RV 1.1.1", "AV 12.1.62", "MS 4.138", "AB 1.1.1"],
+      "description": "Performing prescribed religious rituals and ceremonies"
+    },
+    "philosophical_inquiry": {
+      "positive_karma": 12,
+      "scripture_references": ["RV 10.129.1-7", "CU 6.8.7", "BU 1.4.10", "PU 6.7"],
+      "description": "Seeking wisdom through study and contemplation"
+    },
+    "metaphysical_contemplation": {
+      "positive_karma": 14,
+      "scripture_references": ["RV 10.129.1-7", "KU 1.2.12", "IU 1", "MU 7", "ŚB 1.6.1.1"],
+      "description": "Deep reflection on the nature of reality and existence"
+    },
+    "devotional_singing": {
+      "positive_karma": 8,
+      "scripture_references": ["SV 1.1.1.1"],
+      "description": "Chanting sacred texts and hymns with devotion"
+    },
+    "spiritual_realization": {
+      "positive_karma": 20,
+      "scripture_references": ["YV 39.1", "CU 6.8.7", "BU 1.4.10", "KU 1.2.12", "MU 7", "KA 2.1"],
+      "description": "Achieving insights into the nature of the Self and reality"
+    },
+    "worldly_wellbeing": {
+      "positive_karma": 5,
+      "scripture_references": ["AV 12.1.62"],
+      "description": "Actions that promote material prosperity and health"
+    },
+    "self_discipline": {
+      "positive_karma": 12,
+      "scripture_references": ["KU 1.2.20", "TU 2.1"],
+      "description": "Practicing self-control and restraint"
+    },
+    "devotional_practice": {
+      "positive_karma": 10,
+      "scripture_references": ["IU 1"],
+      "description": "Cultivating devotion and surrender to the divine"
+    },
+    "self_affirmation": {
+      "positive_karma": 18,
+      "scripture_references": ["BU 1.4.10"],
+      "description": "Recognizing one's divine nature and cosmic identity"
+    },
+    "ethical_conduct": {
+      "positive_karma": 15,
+      "scripture_references": ["MS 4.138", "YS 1.112", "NS 1.4", "VS 42.18", "TU 2.1"],
+      "description": "Following moral principles and righteous behavior"
+    },
+    "truthfulness": {
+      "positive_karma": 12,
+      "scripture_references": ["MS 4.138", "YS 1.112", "TU 2.1"],
+      "description": "Speaking and living in accordance with truth"
+    },
+    "karmic_law": {
+      "positive_karma": 16,
+      "scripture_references": ["MS 12.6"],
+      "description": "Understanding and accepting the law of cause and effect"
+    },
+    "personal_responsibility": {
+      "positive_karma": 14,
+      "scripture_references": ["MS 12.6"],
+      "description": "Taking ownership of one's actions and their consequences"
+    },
+    "non_violence": {
+      "positive_karma": 13,
+      "scripture_references": ["NS 1.4", "VS 42.18"],
+      "description": "Practicing ahimsa in thought, word, and deed"
+    },
+    "dharma_understanding": {
+      "positive_karma": 11,
+      "scripture_references": ["PS 1.26", "YS 1.8", "AB 1.1.1", "MU 1.1.4-5"],
+      "description": "Comprehending one's duty and righteous path"
+    },
+    "cosmic_law": {
+      "positive_karma": 9,
+      "scripture_references": ["PS 1.26", "PU 6.7"],
+      "description": "Recognizing universal principles and natural order"
+    }
+  }
+}

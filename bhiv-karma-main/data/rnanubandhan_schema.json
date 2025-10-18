@@ -1,0 +1,188 @@
+{
+  "rnanubandhan": {
+    "schema": {
+      "collection_name": "rnanubandhan",
+      "fields": {
+        "_id": {
+          "type": "ObjectId",
+          "description": "Unique identifier for the debt record"
+        },
+        "source_user": {
+          "type": "string",
+          "required": true,
+          "description": "User who owes the debt (debtor)"
+        },
+        "target_user": {
+          "type": "string",
+          "required": true,
+          "description": "User to whom the debt is owed (creditor)"
+        },
+        "debt_type": {
+          "type": "string",
+          "required": true,
+          "enum": [
+            "karmic_debt",
+            "moral_obligation",
+            "spiritual_debt",
+            "educational_debt",
+            "service_debt",
+            "gratitude_debt"
+          ],
+          "description": "Type of karmic debt or obligation"
+        },
+        "karma_balance": {
+          "type": "number",
+          "required": true,
+          "description": "Amount of karma debt (negative) or credit (positive)"
+        },
+        "description": {
+          "type": "string",
+          "required": false,
+          "description": "Description of the debt or obligation"
+        },
+        "source_action": {
+          "type": "string",
+          "required": false,
+          "description": "Action that created the debt"
+        },
+        "scripture_reference": {
+          "type": "object",
+          "required": false,
+          "properties": {
+            "text": {
+              "type": "string",
+              "description": "Name of the scripture"
+            },
+            "verse": {
+              "type": "string",
+              "description": "Verse reference"
+            },
+            "translation": {
+              "type": "string",
+              "description": "Translation of the verse"
+            }
+          },
+          "description": "Relevant Vedic scripture reference"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "active",
+            "resolved",
+            "in_progress",
+            "disputed"
+          ],
+          "default": "active",
+          "description": "Current status of the debt"
+        },
+        "created_at": {
+          "type": "date",
+          "required": true,
+          "description": "Timestamp when the debt was created"
+        },
+        "updated_at": {
+          "type": "date",
+          "required": true,
+          "description": "Timestamp when the debt was last updated"
+        },
+        "resolved_at": {
+          "type": "date",
+          "required": false,
+          "description": "Timestamp when the debt was resolved"
+        },
+        "resolution_method": {
+          "type": "string",
+          "enum": [
+            "karma_repayment",
+            "service_rendered",
+            "spiritual_practice",
+            "mediation",
+            "time_lapse"
+          ],
+          "required": false,
+          "description": "How the debt was resolved"
+        }
+      }
+    },
+    "debt_types": {
+      "karmic_debt": {
+        "description": "Debt arising from negative actions that create karmic consequences",
+        "karma_impact": "negative",
+        "resolution_methods": [
+          "karma_repayment",
+          "spiritual_practice",
+          "service_rendered"
+        ]
+      },
+      "moral_obligation": {
+        "description": "Debt arising from moral or ethical transgressions",
+        "karma_impact": "negative",
+        "resolution_methods": [
+          "service_rendered",
+          "spiritual_practice",
+          "mediation"
+        ]
+      },
+      "spiritual_debt": {
+        "description": "Debt to spiritual teachers, traditions, or divine principles",
+        "karma_impact": "positive_when_repaid",
+        "resolution_methods": [
+          "spiritual_practice",
+          "service_rendered"
+        ]
+      },
+      "educational_debt": {
+        "description": "Debt to teachers and knowledge providers",
+        "karma_impact": "positive_when_repaid",
+        "resolution_methods": [
+          "service_rendered",
+          "karma_repayment"
+        ]
+      },
+      "service_debt": {
+        "description": "Debt for services received but not yet reciprocated",
+        "karma_impact": "neutral_to_positive",
+        "resolution_methods": [
+          "service_rendered",
+          "karma_repayment"
+        ]
+      },
+      "gratitude_debt": {
+        "description": "Debt of gratitude for kindness, support, or blessings received",
+        "karma_impact": "positive_when_repaid",
+        "resolution_methods": [
+          "service_rendered",
+          "spiritual_practice",
+          "karma_repayment"
+        ]
+      }
+    },
+    "resolution_methods": {
+      "karma_repayment": {
+        "description": "Repaying debt through positive karma actions",
+        "karma_multiplier": 1.2,
+        "time_factor": "immediate"
+      },
+      "service_rendered": {
+        "description": "Resolving debt through direct service to the creditor",
+        "karma_multiplier": 1.5,
+        "time_factor": "variable"
+      },
+      "spiritual_practice": {
+        "description": "Resolving debt through spiritual disciplines and practices",
+        "karma_multiplier": 2.0,
+        "time_factor": "long_term"
+      },
+      "mediation": {
+        "description": "Resolving debt through third-party mediation",
+        "karma_multiplier": 0.8,
+        "time_factor": "moderate"
+      },
+      "time_lapse": {
+        "description": "Debt naturally diminishes over time",
+        "karma_multiplier": 0.5,
+        "time_factor": "very_long_term"
+      }
+    }
+  }
+}
